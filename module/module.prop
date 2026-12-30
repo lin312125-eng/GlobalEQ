@@ -1,0 +1,6 @@
+id=globaleq
+name=GlobalEQ 全局音效引擎
+version=v5.0
+versionCode=5
+author=GlobalEQ
+description=自研全局音效引擎 libglobaleq.so v5（15段EQ + 4段参数均衡 + 动态/多段压缩/限幅软膝 + 噪声门 + AGC/LUFS 自动电平 + 谐波激励/空气感/瞬态整形 + 虚拟低音/环绕/中置/低音合单/左右独立增益延时 + 混响空间 + 频谱分析），兼容原厂音效，附控制端 App。

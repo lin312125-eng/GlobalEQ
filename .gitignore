@@ -1,0 +1,13 @@
+# Build outputs
+app/build/
+build/
+*.idsig
+*.keystore
+javac_err.txt
+
+# Local tooling
+.gradle/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
